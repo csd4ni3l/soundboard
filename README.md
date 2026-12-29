@@ -8,7 +8,7 @@ You might ask, why? And my answer is why not? Also because i wanted to learn Rus
 | Topic | Linux | Windows | MacOS & Other
 | -------- | ------- | ------- | ------- |
 | Requirements | ALSA & PulseAudio/Pipewire-pulse, optionally FFmpeg for youtube downloader | Needs the [VB-Cable driver](https://vb-audio.com/Cable), optionally FFmpeg for youtube downloader | Unknown (optionally FFmpeg for youtube downloader)|
-| Build Requirements | Rust, the `mold` linker and `clang` to compile fast | Rust, any C compiler | Unknown |
+| Build Requirements | Rust, any C compiler | Rust, any C compiler | Unknown |
 | FFmpeg | Optionally for youtube downloader | Optional, Automatic install on Windows 11 (winget) | Optionally for youtube downloader |
 | Virtual Mic | Pulseaudio/Pipewire | VB-Cable | No |
 | App Selection | Yes | No | No |

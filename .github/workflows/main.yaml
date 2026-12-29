@@ -32,11 +32,11 @@ jobs:
             target
           key: ${{ runner.os }}-cargo-${{ hashFiles('**/Cargo.lock') }}
 
-      - name: Install mold, clang, Wayland, ALSA and x11 headers and dependencies (Linux)
+      - name: Install Wayland, ALSA and x11 headers and dependencies (Linux)
         if: matrix.os == 'ubuntu-22.04'
         run: |
           sudo apt update
-          sudo apt install -y build-essential clang cmake pkg-config mold \
+          sudo apt install -y build-essential cmake pkg-config \
             libwayland-dev libxkbcommon-dev libegl1-mesa-dev \
             libwayland-egl-backend-dev \
             libx11-dev libxext-dev libxrandr-dev libxinerama-dev libxcursor-dev \
